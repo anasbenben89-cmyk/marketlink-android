@@ -12,7 +12,7 @@ import android.webkit.WebResourceRequest;
 
 public final class MainActivity extends Activity {
     private static final String APP_URL =
-            "https://anasbenben89-cmyk.github.io/marketlink-android/";
+            "https://cdn.jsdelivr.net/gh/anasbenben89-cmyk/marketlink-android@v1.0.0/index.html";
     private WebView webView;
 
     @Override
@@ -27,7 +27,7 @@ public final class MainActivity extends Activity {
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
                 if ("https".equals(uri.getScheme())
-                        && "anasbenben89-cmyk.github.io".equals(uri.getHost())) {
+                        && "cdn.jsdelivr.net".equals(uri.getHost())) {
                     return false;
                 }
                 startActivity(new Intent(Intent.ACTION_VIEW, uri));
