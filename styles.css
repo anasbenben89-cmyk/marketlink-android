@@ -1,0 +1,86 @@
+:root {
+  color-scheme: light;
+  --ink: #192c27;
+  --muted: #68766e;
+  --green: #286a51;
+  --green-dark: #1e513d;
+  --paper: #f5f6f2;
+  --line: #e5e9e1;
+  font-family: "DM Sans", Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 12% 8%, #e9f0e7 0, transparent 34%), var(--paper); }
+button, input, textarea { font: inherit; }
+.topbar { height: 76px; max-width: 1160px; margin: auto; padding: 0 30px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-size: 19px; font-weight: 700; letter-spacing: -.7px; }
+.brand-mark { width: 31px; height: 31px; border-radius: 10px; display: grid; place-items: center; color: #fff; background: var(--green); font-family: Georgia, serif; font-size: 21px; }
+.top-note { color: var(--muted); font-size: 13px; }
+.page-shell { max-width: 1160px; margin: 0 auto; padding: 65px 30px 78px; }
+.editor-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 95px; align-items: center; }
+.intro { padding: 0 0 30px 14px; }
+.eyebrow { color: var(--green); font-size: 10px; letter-spacing: 2px; font-weight: 700; margin: 0 0 17px; }
+h1 { font: 600 clamp(42px, 5.2vw, 64px)/1.08 "Playfair Display", Georgia, serif; letter-spacing: -2px; margin: 0; }
+h1 span { color: var(--green); }
+.intro-copy { max-width: 385px; margin: 22px 0; color: var(--muted); font-size: 16px; line-height: 1.7; }
+.trust-note { margin-top: 35px; color: #53645a; font-size: 13px; }
+.sparkle { color: #bd8e40; margin-right: 7px; }
+.form-card { background: #fff; border: 1px solid #edf0eb; border-radius: 20px; padding: 34px 36px 27px; box-shadow: 0 18px 55px #233d2d0c; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.section-heading .eyebrow { margin-bottom: 8px; font-size: 9px; }
+h2 { font-size: 19px; letter-spacing: -.4px; margin: 0; }
+.step-badge { color: #819087; font-size: 10px; letter-spacing: .7px; border: 1px solid var(--line); padding: 7px 10px; border-radius: 20px; }
+label { display: block; margin: 15px 0 7px; color: #35473d; font-size: 12px; font-weight: 600; }
+.required { color: #bd694a; }
+.optional { color: #98a39b; font-size: 10px; font-weight: 400; margin-left: 4px; }
+input, textarea { width: 100%; border: 1px solid #e2e7e1; border-radius: 9px; background: #fcfdfb; padding: 11px 12px; outline: none; color: var(--ink); font-size: 13px; transition: border-color .15s, box-shadow .15s; }
+input:focus, textarea:focus { border-color: #83ad94; box-shadow: 0 0 0 3px #d9e9dc77; }
+input::placeholder, textarea::placeholder { color: #aab3ac; }
+textarea { resize: vertical; min-height: 78px; line-height: 1.5; }
+.field-row { display: grid; grid-template-columns: .72fr 1.28fr; gap: 14px; }
+.primary-button { width: 100%; margin-top: 23px; border: 0; border-radius: 9px; background: var(--green); color: #fff; padding: 14px; font-size: 13px; font-weight: 600; cursor: pointer; transition: background .15s, transform .15s; }
+.primary-button:hover { background: var(--green-dark); transform: translateY(-1px); }
+.primary-button span { font-size: 17px; vertical-align: -1px; margin-left: 4px; }
+.privacy-note { text-align: center; margin: 11px 0 0; color: #8b978e; font-size: 10px; line-height: 1.5; }
+.result-box { margin-top: 22px; padding: 18px; background: #f2f7f1; border: 1px solid #dfebdf; border-radius: 12px; }
+.result-title { margin: 0 0 5px; font-weight: 700; font-size: 14px; }
+.result-copy { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+.link-row { display: flex; gap: 8px; }
+.link-row input { min-width: 0; font-size: 11px; background: #fff; }
+.copy-button { flex: 0 0 auto; padding: 0 13px; border: 0; border-radius: 8px; background: var(--green); color: #fff; font-size: 11px; font-weight: 600; cursor: pointer; }
+.text-button, .preview-link { display: inline-block; margin: 13px 12px 0 0; padding: 0; border: 0; background: none; color: var(--green-dark); text-decoration: none; font-size: 11px; font-weight: 600; cursor: pointer; }
+footer { max-width: 1100px; margin: auto; padding: 22px 30px 30px; display: flex; justify-content: space-between; gap: 14px; border-top: 1px solid #e7ebe4; color: #859087; font-size: 10px; }
+.footer-dot { margin: 0 6px; color: #b48d55; }
+
+.product-view { max-width: 730px; margin: 0 auto; }
+.product-shell { overflow: hidden; border: 1px solid #e7ebe4; border-radius: 21px; background: white; box-shadow: 0 18px 55px #233d2d0c; }
+.product-image { width: 100%; max-height: 440px; object-fit: cover; display: block; background: #edf1eb; }
+.product-no-image { min-height: 235px; display: grid; place-items: center; background: linear-gradient(135deg, #e6eee5, #f7f1e5); color: var(--green); font: 600 64px "Playfair Display", Georgia, serif; }
+.product-info { padding: 35px 38px 38px; }
+.product-info .eyebrow { margin-bottom: 11px; }
+.product-info h1 { font-size: clamp(35px, 6vw, 52px); letter-spacing: -1px; }
+.product-price { margin: 14px 0; color: var(--green); font-size: 20px; font-weight: 600; }
+.product-description { color: #647168; line-height: 1.75; white-space: pre-wrap; margin: 15px 0 25px; }
+.buy-button { display: inline-block; padding: 13px 22px; border-radius: 9px; background: var(--green); color: white; text-decoration: none; font-size: 13px; font-weight: 600; }
+.product-actions { padding: 0 38px 30px; }
+.product-actions .text-button { margin-top: 0; }
+.not-found { padding: 50px 20px; text-align: center; background: white; border-radius: 18px; }
+
+@media (max-width: 780px) {
+  .page-shell { padding: 35px 20px 54px; }
+  .editor-layout { grid-template-columns: 1fr; gap: 27px; }
+  .intro { padding: 0; }
+  h1 { font-size: 48px; }
+  .intro-copy { margin: 13px 0; }
+  .trust-note { margin-top: 18px; }
+  .form-card { padding: 26px 22px 22px; }
+  footer { padding: 18px 20px 25px; flex-direction: column; }
+}
+@media (max-width: 420px) {
+  .topbar { padding: 0 20px; }
+  .top-note { font-size: 11px; }
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+  .product-info, .product-actions { padding-left: 23px; padding-right: 23px; }
+}

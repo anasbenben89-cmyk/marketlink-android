@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <meta name="description" content="Create and share a beautiful product page in seconds with MarketLink.">
+  <title>MarketLink — your product, one link away</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="MarketLink home"><span class="brand-mark">M</span>marketlink</a>
+    <span class="top-note">Simple links. More customers.</span>
+  </header>
+  <main id="app" class="page-shell">
+    <section id="editor" class="editor-layout">
+      <div class="intro">
+        <p class="eyebrow">YOUR LITTLE SHOP, ONLINE</p>
+        <h1>Your product,<br><span>one link away.</span></h1>
+        <p class="intro-copy">Make a lovely product page and share it anywhere. No storefront or tech skills needed.</p>
+        <div class="trust-note"><span class="sparkle">✦</span> Ready to share in under a minute</div>
+      </div>
+      <section class="form-card" aria-labelledby="form-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">START HERE</p>
+            <h2 id="form-title">Tell us about your product</h2>
+          </div>
+          <span class="step-badge">01 / 01</span>
+        </div>
+        <form id="product-form">
+          <label for="name">Product name <span class="required">*</span></label>
+          <input id="name" name="name" maxlength="80" placeholder="e.g. Sunday ceramic mug" required>
+
+          <div class="field-row">
+            <div>
+              <label for="price">Price</label>
+              <input id="price" name="price" maxlength="30" placeholder="e.g. $24">
+            </div>
+            <div>
+              <label for="image">Product image URL</label>
+              <input id="image" name="image" type="url" maxlength="500" placeholder="https://…">
+            </div>
+          </div>
+
+          <label for="description">A little about it</label>
+          <textarea id="description" name="description" maxlength="500" rows="3" placeholder="What makes it special?"></textarea>
+
+          <label for="destination">Where should the button go? <span class="optional">Optional</span></label>
+          <input id="destination" name="destination" type="url" maxlength="500" placeholder="https://your-shop.com/product">
+
+          <button class="primary-button" type="submit">Create my product link <span aria-hidden="true">↗</span></button>
+          <p class="privacy-note">Your details are saved inside the link, not on a server. Anyone with it can see them.</p>
+        </form>
+        <div id="result" class="result-box" hidden aria-live="polite">
+          <p class="result-title">Your page is ready!</p>
+          <p class="result-copy">Copy this link and share it with your customers.</p>
+          <div class="link-row">
+            <input id="share-url" aria-label="Your product page link" readonly>
+            <button id="copy-button" class="copy-button" type="button">Copy link</button>
+          </div>
+          <button id="share-button" class="text-button" type="button">Share with…</button>
+          <a id="preview-link" class="preview-link" target="_blank" rel="noopener">Preview product page ↗</a>
+        </div>
+      </section>
+    </section>
+    <section id="product-view" class="product-view" hidden aria-label="Product page"></section>
+  </main>
+  <footer><span>Made for makers and small businesses</span><span>MarketLink <span class="footer-dot">•</span> Your products deserve to be seen</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
