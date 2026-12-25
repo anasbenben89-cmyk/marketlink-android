@@ -4,7 +4,7 @@ MarketLink turns a product's name, price, description, image, and destination in
 
 ## Use the web app
 
-Open the [MarketLink product creator](https://cdn.jsdelivr.net/gh/anasbenben89-cmyk/marketlink-android@v1.0.0/index.html), fill in the product details, and copy or share the generated URL. Anyone with the link can view the product page. Avoid putting private information in a public link.
+Open the [MarketLink product creator](https://cdn.jsdelivr.net/gh/anasbenben89-cmyk/marketlink-android@v1.0.1/index.html), fill in the product details, and copy or share the generated URL. Anyone with the link can view the product page. Avoid putting private information in a public link.
 
 ## Install on Android
 
